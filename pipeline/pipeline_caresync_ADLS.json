@@ -17,7 +17,7 @@
 				"typeProperties": {
 					"source": {
 						"type": "PostgreSqlV2Source",
-						"query": "SELECT *\nFROM public.hospitals\nLIMIT 5; ",
+						"query": "SELECT\n    current_database() AS database_name,\n    current_user AS database_user,\n    to_regclass('public.hospitals')::text AS table_found; ",
 						"queryTimeout": "02:00:00"
 					},
 					"sink": {
