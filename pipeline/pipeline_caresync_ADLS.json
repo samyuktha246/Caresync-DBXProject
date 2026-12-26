@@ -17,6 +17,7 @@
 				"typeProperties": {
 					"source": {
 						"type": "PostgreSqlV2Source",
+						"query": "SELECT *\nFROM public.hospitals\nLIMIT 5; ",
 						"queryTimeout": "02:00:00"
 					},
 					"sink": {
